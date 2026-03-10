@@ -1,0 +1,77 @@
+.container {
+  width: 1160px;
+  margin: 0 auto;
+}
+.slider_img {
+  width: 100%;
+  height: 580px;
+}
+.s1 {
+  background: url(../img/bannerSlider01.jpg) no-repeat center top;
+}
+.s2 {
+  background: url(../img/bannerSlider02.jpg) no-repeat center top;
+}
+.s3 {
+  background: url(../img/bannerSlider03.jpg) no-repeat center top;
+}
+.s4 {
+  background: url(../img/bannerSlider03.jpg) no-repeat center top;
+}
+#sliderType .desc {
+  font-family: "GMarketSans";
+  height: inherit;
+  box-sizing: border-box;
+  padding: 100px 0;
+}
+.desc span {
+  background: white;
+  padding: 1px 14px 2px 14px;
+  text-transform: uppercase;
+  border-radius: 30px;
+  display: inline-block;
+  margin-bottom: 20px;
+  margin-left: 10px;
+}
+.desc h3 {
+  color: #fff;
+  font-size: 100px;
+  font-weight: 300;
+  line-height: 1;
+}
+.desc p {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 300;
+  width: 507px;
+  line-height: 133%;
+  margin-bottom: 70px;
+}
+.desc .brn {
+}
+.desc .brn a {
+  display: inline-block;
+  background: #fff;
+  padding: 11px 50px;
+}
+.desc .brn a.brown {
+  margin-left: 20px;
+  background: #202022;
+  color: #fff;
+}
+
+/* swiper */
+.dessert_hero .swiper-button-next,
+.dessert_hero .swiper-button-prev {
+  color: #fff;
+}
+.dessert_hero .swiper-pagination {
+  color: #fff;
+}
+.dessert_hero {
+  --swiper-pagination-color: #202022;
+  --swiper-pagination-bullet-size: 15px;
+  --swiper-pagination-bullet-inactive-color: #ffffff;
+  --swiper-pagination-bullet-inactive-opacity: 1;
+  --swiper-pagination-bullet-horizontal-gap: 20px;
+}
